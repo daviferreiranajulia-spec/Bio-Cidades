@@ -1,0 +1,1085 @@
+
+/* ========================================
+   BIO-CIDADES
+   CSS — PÁGINA O PROJETO
+======================================== */
+
+
+/* ========================================
+   RESET
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: #f4f8f2;
+    color: #173b2b;
+
+    line-height: 1.6;
+
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+
+/* ========================================
+   CORES
+======================================== */
+
+:root {
+    --verde-principal: #146b3a;
+    --verde: #159447;
+    --verde-escuro: #123f2b;
+    --verde-footer: #0d3022;
+
+    --verde-claro: #d7f1df;
+    --verde-fundo: #eaf5ed;
+    --fundo: #f4f8f2;
+
+    --branco: #ffffff;
+
+    --texto: #173b2b;
+    --texto-secundario: #557064;
+
+    --borda: #dce9df;
+
+    --verde-destaque: #79d69b;
+}
+
+
+/* ========================================
+   CABEÇALHO
+======================================== */
+
+.header {
+    width: 100%;
+    min-height: 80px;
+
+    padding: 15px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 30px;
+
+    background: var(--branco);
+
+    border-bottom: 1px solid var(--borda);
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+
+/* LOGO */
+
+.logo {
+    flex-shrink: 0;
+
+    color: var(--verde-principal);
+
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #1d9b50;
+}
+
+
+/* MENU */
+
+.menu {
+    display: flex;
+    align-items: center;
+
+    justify-content: flex-end;
+
+    flex-wrap: wrap;
+
+    gap: 28px;
+}
+
+.menu a {
+    position: relative;
+
+    padding: 5px 0;
+
+    color: #28543f;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: color 0.3s ease;
+}
+
+.menu a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--verde);
+
+    transition: width 0.3s ease;
+}
+
+.menu a:hover,
+.menu a.active {
+    color: var(--verde);
+}
+
+.menu a:hover::after,
+.menu a.active::after {
+    width: 100%;
+}
+
+
+/* ========================================
+   ELEMENTOS GERAIS
+======================================== */
+
+.number {
+    display: block;
+
+    margin-bottom: 15px;
+
+    color: var(--verde);
+
+    font-size: 13px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+h2 {
+    color: #123c2a;
+
+    line-height: 1.12;
+}
+
+p {
+    color: var(--texto-secundario);
+}
+
+
+/* ========================================
+   BOTÃO
+======================================== */
+
+.button {
+    display: inline-block;
+
+    padding: 14px 28px;
+
+    border: 2px solid transparent;
+    border-radius: 30px;
+
+    background: var(--verde);
+
+    color: var(--branco);
+
+    font-weight: 700;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.button:hover {
+    background: #107637;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 25px rgba(21, 148, 71, 0.20);
+}
+
+
+/* ========================================
+   PLACEHOLDER
+======================================== */
+
+.image-placeholder {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    color: var(--branco);
+
+    font-size: 80px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(20, 107, 58, 0.92),
+            rgba(28, 120, 146, 0.92)
+        );
+}
+
+.image-placeholder span {
+    padding: 0 20px;
+
+    color: var(--branco);
+
+    font-size: 15px;
+    font-weight: bold;
+
+    opacity: 0.9;
+}
+
+
+/* ========================================
+   HERO
+======================================== */
+
+.projeto-hero {
+    min-height: 85vh;
+
+    padding: 100px 8%;
+
+    display: grid;
+
+    grid-template-columns: 1.5fr 0.5fr;
+
+    align-items: center;
+
+    gap: 80px;
+
+    background:
+        radial-gradient(
+            circle at 85% 15%,
+            #d7f1df,
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #f5faf5,
+            #e7f4ea
+        );
+}
+
+.projeto-hero-text {
+    max-width: 850px;
+}
+
+.projeto-hero h1 {
+    margin: 20px 0 30px;
+
+    color: var(--verde-principal);
+
+    font-size: clamp(52px, 7vw, 92px);
+
+    line-height: 0.98;
+}
+
+.projeto-hero-text > p {
+    max-width: 680px;
+
+    margin-bottom: 30px;
+
+    font-size: 19px;
+}
+
+.projeto-hero-side {
+    padding: 35px;
+
+    border-left: 2px solid var(--verde);
+}
+
+.hero-numero {
+    display: block;
+
+    margin-bottom: 40px;
+
+    color: var(--verde);
+
+    font-size: 70px;
+    font-weight: 800;
+
+    line-height: 1;
+}
+
+.hero-info p {
+    margin: 15px 0;
+
+    color: #28543f;
+
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.hero-linha {
+    height: 1px;
+
+    background: #cbded2;
+}
+
+
+/* ========================================
+   CONTEXTO
+======================================== */
+
+.projeto-contexto {
+    padding: 130px 8%;
+
+    display: grid;
+
+    grid-template-columns: 0.5fr 1.5fr;
+
+    gap: 100px;
+
+    background: var(--branco);
+}
+
+.projeto-label {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+.label-text {
+    color: #8aa596;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+}
+
+.projeto-texto-grande {
+    max-width: 850px;
+}
+
+.projeto-texto-grande h2 {
+    margin-bottom: 30px;
+
+    font-size: clamp(40px, 5vw, 65px);
+}
+
+.projeto-texto-grande p {
+    max-width: 720px;
+
+    margin-bottom: 22px;
+
+    font-size: 18px;
+}
+
+
+/* ========================================
+   DESAFIO
+======================================== */
+
+.projeto-desafio {
+    padding: 130px 8%;
+
+    display: grid;
+
+    grid-template-columns: 0.8fr 1.2fr;
+
+    gap: 100px;
+
+    background: var(--verde-fundo);
+}
+
+.desafio-intro h2 {
+    margin-top: 20px;
+
+    font-size: clamp(40px, 5vw, 60px);
+}
+
+.desafio-conteudo {
+    max-width: 750px;
+}
+
+.texto-destaque {
+    margin-bottom: 60px;
+
+    color: #28543f;
+
+    font-size: 24px;
+    font-weight: 600;
+
+    line-height: 1.45;
+}
+
+.desafio-item {
+    padding: 30px 0;
+
+    display: grid;
+
+    grid-template-columns: 70px 1fr;
+
+    gap: 25px;
+
+    border-top: 1px solid #c8ddd0;
+}
+
+.desafio-item strong {
+    color: var(--verde);
+
+    font-size: 20px;
+}
+
+.desafio-item h3 {
+    margin-bottom: 8px;
+
+    color: var(--verde-principal);
+
+    font-size: 21px;
+}
+
+
+/* ========================================
+   IDEIA
+======================================== */
+
+.projeto-ideia {
+    padding: 130px 8%;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 100px;
+
+    background: var(--branco);
+}
+
+.ideia-imagem {
+    min-height: 520px;
+
+    overflow: hidden;
+
+    border-radius: 35px;
+
+    box-shadow:
+        0 20px 50px rgba(23, 59, 43, 0.10);
+}
+
+.ideia-texto {
+    max-width: 650px;
+}
+
+.ideia-texto h2 {
+    margin-bottom: 30px;
+
+    font-size: clamp(40px, 5vw, 60px);
+}
+
+.ideia-texto p {
+    margin-bottom: 22px;
+
+    font-size: 18px;
+}
+
+
+/* ========================================
+   OBJETIVOS
+======================================== */
+
+.projeto-objetivos {
+    padding: 130px 8%;
+
+    background: var(--verde-escuro);
+}
+
+.objetivos-titulo {
+    max-width: 750px;
+
+    margin-bottom: 70px;
+}
+
+.objetivos-titulo .number {
+    color: var(--verde-destaque);
+}
+
+.objetivos-titulo h2 {
+    color: var(--branco);
+
+    font-size: clamp(42px, 5vw, 65px);
+}
+
+.objetivos-conteudo {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.objetivos-conteudo article {
+    min-height: 260px;
+
+    padding: 30px;
+
+    border-top: 2px solid var(--verde-destaque);
+
+    background: rgba(255, 255, 255, 0.05);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.objetivos-conteudo article:hover {
+    transform: translateY(-6px);
+
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.objetivos-conteudo article > span {
+    display: block;
+
+    margin-bottom: 45px;
+
+    color: var(--verde-destaque);
+
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.objetivos-conteudo h3 {
+    margin-bottom: 15px;
+
+    color: var(--branco);
+
+    font-size: 25px;
+}
+
+.objetivos-conteudo p {
+    color: #cde2d5;
+}
+
+
+/* ========================================
+   FLUXO
+======================================== */
+
+.projeto-fluxo {
+    padding: 130px 8%;
+
+    display: grid;
+
+    grid-template-columns: 0.9fr 1.1fr;
+
+    gap: 100px;
+
+    background: var(--fundo);
+}
+
+.fluxo-texto {
+    max-width: 650px;
+}
+
+.fluxo-texto h2 {
+    margin-bottom: 30px;
+
+    font-size: clamp(40px, 5vw, 60px);
+}
+
+.fluxo-texto p {
+    font-size: 18px;
+}
+
+.fluxo-etapas {
+    border-top: 1px solid #cbded2;
+}
+
+.etapa {
+    padding: 30px 0;
+
+    display: grid;
+
+    grid-template-columns: 80px 1fr;
+
+    gap: 20px;
+
+    border-bottom: 1px solid #cbded2;
+}
+
+.etapa strong {
+    color: var(--verde);
+
+    font-size: 18px;
+}
+
+.etapa h3 {
+    margin-bottom: 5px;
+
+    color: var(--verde-principal);
+
+    font-size: 22px;
+}
+
+
+/* ========================================
+   DIFERENCIAL
+======================================== */
+
+.projeto-diferencial {
+    padding: 130px 8%;
+
+    background: var(--branco);
+}
+
+.diferencial-topo {
+    max-width: 900px;
+
+    margin-bottom: 70px;
+}
+
+.diferencial-topo h2 {
+    margin-top: 20px;
+
+    font-size: clamp(40px, 5vw, 65px);
+}
+
+.diferencial-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 60px;
+}
+
+.diferencial-grid article {
+    padding-top: 25px;
+
+    border-top: 2px solid var(--verde);
+}
+
+.diferencial-grid span {
+    display: block;
+
+    margin-bottom: 20px;
+
+    color: var(--verde);
+
+    font-size: 13px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+.diferencial-grid p {
+    font-size: 17px;
+}
+
+
+/* ========================================
+   FUTURO
+======================================== */
+
+.projeto-futuro {
+    min-height: 600px;
+
+    padding: 100px 8%;
+
+    display: grid;
+
+    grid-template-columns: 0.4fr 1.6fr;
+
+    align-items: center;
+
+    gap: 70px;
+
+    background: var(--verde-fundo);
+}
+
+.futuro-numero {
+    color: var(--verde);
+
+    font-size: 160px;
+
+    font-weight: 800;
+
+    line-height: 1;
+}
+
+.futuro-texto {
+    max-width: 750px;
+}
+
+.futuro-texto h2 {
+    margin-bottom: 30px;
+
+    font-size: clamp(42px, 5vw, 65px);
+}
+
+.futuro-texto p {
+    margin-bottom: 20px;
+
+    font-size: 18px;
+}
+
+.futuro-texto .button {
+    margin-top: 15px;
+}
+
+
+/* ========================================
+   CTA
+======================================== */
+
+.projeto-cta {
+    padding: 130px 8%;
+
+    text-align: center;
+
+    background: var(--verde-principal);
+}
+
+.projeto-cta .number {
+    color: #9ee0b6;
+}
+
+.projeto-cta h2 {
+    max-width: 950px;
+
+    margin: 20px auto 45px;
+
+    color: var(--branco);
+
+    font-size: clamp(40px, 5vw, 65px);
+}
+
+.cta-botoes {
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+}
+
+.button-outline {
+    background: transparent;
+
+    border-color: var(--branco);
+}
+
+.button-outline:hover {
+    background: var(--branco);
+
+    color: var(--verde-principal);
+}
+
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+.footer {
+    padding: 60px 8% 30px;
+
+    text-align: center;
+
+    background: var(--verde-footer);
+}
+
+.footer .logo {
+    display: inline-block;
+
+    margin-bottom: 20px;
+
+    color: var(--branco);
+}
+
+.footer .logo span {
+    color: var(--verde-destaque);
+}
+
+.footer > p {
+    max-width: 550px;
+
+    margin: 0 auto 25px;
+
+    color: #cce1d4;
+}
+
+.footer nav {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 25px;
+
+    margin-bottom: 30px;
+}
+
+.footer nav a {
+    color: #d8e9df;
+
+    font-size: 14px;
+
+    transition: color 0.3s ease;
+}
+
+.footer nav a:hover {
+    color: var(--verde-destaque);
+}
+
+.footer small {
+    display: block;
+
+    padding-top: 25px;
+
+    border-top: 1px solid
+        rgba(255, 255, 255, 0.1);
+
+    color: #8fb2a0;
+}
+
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .header {
+        padding: 15px 5%;
+    }
+
+    .menu {
+        gap: 18px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+
+    .projeto-hero,
+    .projeto-contexto,
+    .projeto-desafio,
+    .projeto-ideia,
+    .projeto-fluxo,
+    .projeto-futuro {
+        grid-template-columns: 1fr;
+
+        gap: 60px;
+    }
+
+
+    .projeto-hero {
+        min-height: auto;
+    }
+
+
+    .projeto-hero-side {
+        max-width: 500px;
+    }
+
+
+    .objetivos-conteudo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    .diferencial-grid {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+    }
+
+
+    .futuro-numero {
+        font-size: 110px;
+    }
+
+}
+
+
+/* ========================================
+   CELULAR
+======================================== */
+
+@media (max-width: 600px) {
+
+    .header {
+        position: relative;
+
+        padding: 18px 5%;
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+
+    .menu {
+        width: 100%;
+
+        justify-content: center;
+
+        gap: 8px 16px;
+    }
+
+
+    .menu a {
+        font-size: 12px;
+    }
+
+
+    .projeto-hero,
+    .projeto-contexto,
+    .projeto-desafio,
+    .projeto-ideia,
+    .projeto-objetivos,
+    .projeto-fluxo,
+    .projeto-diferencial,
+    .projeto-futuro,
+    .projeto-cta {
+        padding: 70px 5%;
+    }
+
+
+    .projeto-hero h1 {
+        font-size: 48px;
+    }
+
+
+    .projeto-hero-text > p {
+        font-size: 17px;
+    }
+
+
+    .projeto-hero-side {
+        padding: 25px 20px;
+    }
+
+
+    .hero-numero {
+        font-size: 55px;
+
+        margin-bottom: 30px;
+    }
+
+
+    .projeto-texto-grande p,
+    .ideia-texto p,
+    .fluxo-texto p,
+    .futuro-texto p {
+        font-size: 17px;
+    }
+
+
+    .texto-destaque {
+        font-size: 20px;
+    }
+
+
+    .desafio-item {
+        grid-template-columns: 45px 1fr;
+
+        gap: 15px;
+    }
+
+
+    .ideia-imagem {
+        min-height: 300px;
+
+        border-radius: 25px;
+    }
+
+
+    .objetivos-conteudo {
+        grid-template-columns: 1fr;
+    }
+
+
+    .objetivos-conteudo article {
+        min-height: auto;
+    }
+
+
+    .etapa {
+        grid-template-columns: 55px 1fr;
+
+        gap: 15px;
+    }
+
+
+    .diferencial-grid {
+        gap: 30px;
+    }
+
+
+    .futuro-numero {
+        font-size: 80px;
+    }
+
+
+    .cta-botoes {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+
+    .cta-botoes .button {
+        text-align: center;
+    }
+
+
+    .footer {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+
+    .footer nav {
+        gap: 15px 20px;
+    }
+
+}
